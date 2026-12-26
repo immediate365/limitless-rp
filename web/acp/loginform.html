@@ -1,0 +1,41 @@
+<head>        
+	<link rel="stylesheet" href="css/matrix-login.css" /> 
+</head>
+<html>
+    <body>
+        <div id="loginbox">            
+            <form id="loginform" class="form-vertical" method="POST" action="">
+				 <div class="control-group normal_text"> <h3><img src="img/logo.png" height="70%" width="70%"></h3></div>
+				 <?php
+				  if($fail == true){
+				  ?>
+						<span class="pull-left"><a class="btn btn-info" /> Username or Password incorrect, or you are not an administrator.</a></span>
+                    <br><br><br>
+					<?php
+					}
+					?>
+                <div class="control-group">
+                    <div class="controls">
+                        <div class="main_input_box">
+                            <span class="add-on bg_lg"><i class="icon-user"> </i></span><input type="text" name="username" placeholder="Username" />
+                        </div>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <div class="controls">
+                        <div class="main_input_box">
+                            <span class="add-on bg_ly"><i class="icon-lock"></i></span><input type="password" name="password" placeholder="Password" />
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+							<span class="add-on bg_lg"><button type="submit" name="login" class="btn btn-success" /> Login</button></span>
+				</div>
+            </form>
+        </div>
+        
+        <script src="js/jquery.min.js"></script>  
+        <script src="js/matrix.login.js"></script> 
+    </body>
+
+</html>

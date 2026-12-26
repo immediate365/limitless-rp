@@ -1,0 +1,18 @@
+.fourths{
+	width:33%;
+	float: left;
+}
+.fourths h1{
+	text-align: center;
+}
+.fourths hr{
+	width:60%;
+	margin-left:auto;
+	margin-right: auto;
+}
+.clear{
+	clear: both;
+}
+.property{
+	text-align: center;
+}
